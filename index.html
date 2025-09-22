@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BingeMatch – Swipe. Match. Watch.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <img src="images/logo.png" alt="BingeMatch logo" class="logo" />
+    <h1>BingeMatch</h1>
+    <p class="tagline">Swipe. Match. Watch.</p>
+    <p class="subtagline">Find your next binge together in seconds.</p>
+    <a href="#features" class="btn btn-primary">Learn More</a>
+  </header>
+
+  <main>
+    <section id="features" class="features">
+      <h2>What makes BingeMatch great?</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Swipe to decide</h3>
+          <p>Skip the endless scrolling. Quickly swipe left or right on movies and TV shows to curate your personal watchlist.</p>
+        </div>
+        <div class="feature">
+          <h3>Match with your partner</h3>
+          <p>Link accounts and let BingeMatch show titles you both love. When you both like the same title, it's a match!</p>
+        </div>
+        <div class="feature">
+          <h3>Smart filters</h3>
+          <p>Choose between movies or TV shows, pick your favourite genres and decades, and even select your streaming platform.</p>
+        </div>
+        <div class="feature">
+          <h3>Streaming only</h3>
+          <p>We only show titles available to stream in your region so you never fall in love with something you can't watch at home.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="number">1</div>
+          <h4>Create your account</h4>
+          <p>Sign up in seconds and start exploring content tailored just for you.</p>
+        </div>
+        <div class="step">
+          <div class="number">2</div>
+          <h4>Link with a partner</h4>
+          <p>Connect your account with your partner to see matches and plan your next binge together.</p>
+        </div>
+        <div class="step">
+          <div class="number">3</div>
+          <h4>Swipe &amp; Match</h4>
+          <p>Swipe through titles and watch as matches appear! Flip cards to read descriptions and see where to stream.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Coming soon</h2>
+      <p>We're working hard to bring BingeMatch to iOS and Android. Sign up below to be notified when we launch.</p>
+      <form class="notify-form" onsubmit="event.preventDefault(); alert('Thanks! We will notify you when BingeMatch is available.'); this.reset();">
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit">Notify Me</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> BingeMatch. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Update the year in the footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
